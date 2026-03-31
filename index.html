@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Major Resources Baby & Kids Shop</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #87CEEB;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #ff6f61;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .logo {
+            margin: 0;
+        }
+
+        /* Hero */
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        /* Product List */
+        .product-list {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px auto 20px auto;
+            max-width: 900px;
+            text-align: center;
+            font-size: 15px;
+            line-height: 1.6;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Products */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: calc(33% - 20px);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .product-card img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .product-card button {
+            margin-top: 10px;
+            background-color: #25D366;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background-color: #128C7E;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: white;
+            text-decoration: none;
+            background-color: #25D366;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .contact a:hover {
+            background-color: #128C7E;
+        }
+
+        .email-link {
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .product-card {
+                width: calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .product-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2 class="logo">Major Resources</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Stylish & Affordable Kids Wear</h1>
+        <p>Dress your little ones in comfort and style</p>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <!-- Full Product List -->
+        <div class="product-list">
+            <p>
+                New born baby preparation sets, towels, blankets, vests, rompers, baby carriers, tracksuits, shorts, sweaters, bottoms, jackets, outfits, boyfriend jeans, tights, skin jeans, skirts, princess dresses, chino trousers, sunhats, wool hats, baby bags, t-shirts, socks, pooling socks, rafters, sandals, winter boots, bum shorts & many more.
+            </p>
+        </div>
+
+        <!-- Featured Products -->
+        <div class="products">
+            <div class="product-card">
+                <img src="romper.jpg" alt="Rompers">
+                <h3>Rompers</h3>
+                <p>From $5</p>
+                <button onclick="window.location.href='https://wa.me/263777416822'">
+                    Order on WhatsApp
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Winter_Jackets.png" alt="Jackets">
+                <h3>Bomber Jackets</h3>
+                <p>From $10</p>
+                <button onclick="window.location.href='https://wa.me/263777416822'">
+                    Order on WhatsApp
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Winter-Boots.png" alt="Shoes">
+                <h3>Kids Shoes</h3>
+                <p>From $6</p>
+                <button onclick="window.location.href='https://wa.me/263777416822'">
+                    Order on WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p class="contact">
+            <a href="https://wa.me/263777416822">Chat on WhatsApp</a>
+        </p>
+
+        <p style="text-align:center;">
+            📧 Email: 
+            <a href="mailto:wailerruzivo@gmail.com" class="email-link">
+                wailerruzivo@gmail.com
+            </a>
+        </p>
+
+        <p style="text-align:center;">
+            📍 Visit us: SJ Mall, Shop 22, cnr Mbuya nehanda & Speke Harare
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Major Resources Baby & Kids Shop</p>
+        <p>Your trusted kids fashion store</p>
+    </footer>
+
+</body>
+</html>
